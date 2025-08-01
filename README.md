@@ -35,3 +35,5 @@ Removing the client import in the server Page fixes the issue.
  */
 import "./client";
 ```
+
+Removing `node_modules` and installing with npm also works
